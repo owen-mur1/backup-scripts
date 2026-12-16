@@ -1,0 +1,9 @@
+# owen-mur1/backup-scripts
+.DS_Store
+*.swo
+.cache/
+.direnv/
+build/
+*.swp
+*.tar.gz
+.env
